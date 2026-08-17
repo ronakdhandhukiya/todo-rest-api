@@ -1,0 +1,17 @@
+{
+  "name": "node-todoapp",
+  "version": "1.0.0",
+  "main": "todoApp.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node todoApp.js",
+    "dev":"nodemon todoApp.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  }
+}
